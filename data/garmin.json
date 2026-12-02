@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-02",
   "daily": {
-    "steps": 3913,
-    "resting_hr": 76,
+    "steps": 103,
+    "resting_hr": null,
     "sleep_hours": null
   },
   "vo2max": null,
@@ -51,30 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Putrajaya Running",
-      "type": "running",
-      "date": "2026-11-01 05:05:22",
-      "distance_km": 1.01,
-      "duration_min": 7.5,
-      "pace_min_per_km": 7.43
-    },
-    {
-      "name": "Putrajaya Running",
-      "type": "running",
-      "date": "2026-11-01 05:53:49",
-      "distance_km": 5.01,
-      "duration_min": 29.1,
-      "pace_min_per_km": 5.81
-    },
-    {
-      "name": "Putrajaya Running",
-      "type": "running",
-      "date": "2026-11-01 06:27:19",
-      "distance_km": 4.84,
-      "duration_min": 43.5,
-      "pace_min_per_km": 8.99
-    },
     {
       "name": "Shah Alam - Interval 30min",
       "type": "running",

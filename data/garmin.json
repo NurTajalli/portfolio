@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "daily": {
-    "steps": 156,
-    "resting_hr": null,
+    "steps": 3927,
+    "resting_hr": 80,
     "sleep_hours": null
   },
   "vo2max": null,
@@ -14,6 +14,20 @@
     "heatAltitudeAcclimationDTO": null
   },
   "recent_activities": [
+    {
+      "name": "Strength",
+      "type": "strength_training",
+      "date": "2026-12-04 13:12:01",
+      "distance_km": null,
+      "duration_min": 21.9
+    },
+    {
+      "name": "Treadmill Running",
+      "type": "treadmill_running",
+      "date": "2026-12-04 13:00:14",
+      "distance_km": 0.97,
+      "duration_min": 10.2
+    },
     {
       "name": "Klang Running",
       "type": "running",
@@ -34,31 +48,9 @@
       "date": "2026-11-26 13:18:37",
       "distance_km": null,
       "duration_min": 16.0
-    },
-    {
-      "name": "Treadmill Running",
-      "type": "treadmill_running",
-      "date": "2026-11-25 12:57:07",
-      "distance_km": 5.03,
-      "duration_min": 36.7
-    },
-    {
-      "name": "Klang - Run Workout",
-      "type": "running",
-      "date": "2026-11-24 17:51:41",
-      "distance_km": 2.0,
-      "duration_min": 15.8
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Shah Alam - Interval 30min",
-      "type": "running",
-      "date": "2026-11-03 17:25:31",
-      "distance_km": 7.83,
-      "duration_min": 66.9,
-      "pace_min_per_km": 8.54
-    },
     {
       "name": "Shah Alam Running",
       "type": "running",
@@ -266,6 +258,14 @@
       "distance_km": 10.66,
       "duration_min": 90.0,
       "pace_min_per_km": 8.44
+    },
+    {
+      "name": "Treadmill Running",
+      "type": "treadmill_running",
+      "date": "2026-12-04 13:00:14",
+      "distance_km": 0.97,
+      "duration_min": 10.2,
+      "pace_min_per_km": 10.52
     }
   ]
 }

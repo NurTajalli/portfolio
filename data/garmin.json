@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "daily": {
-    "steps": 9921,
-    "resting_hr": 75,
+    "steps": 682,
+    "resting_hr": null,
     "sleep_hours": null
   },
-  "vo2max": 41.4,
+  "vo2max": null,
   "training_status": {
     "userId": 115612474,
     "mostRecentVO2Max": null,
@@ -51,14 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Shah Alam - 30s x 10",
-      "type": "running",
-      "date": "2026-11-10 06:39:55",
-      "distance_km": 4.59,
-      "duration_min": 32.1,
-      "pace_min_per_km": 6.99
-    },
     {
       "name": "Treadmill Running",
       "type": "treadmill_running",

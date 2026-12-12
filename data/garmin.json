@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-12",
   "daily": {
-    "steps": 682,
-    "resting_hr": null,
+    "steps": 10522,
+    "resting_hr": 73,
     "sleep_hours": null
   },
-  "vo2max": null,
+  "vo2max": 41.5,
   "training_status": {
     "userId": 115612474,
     "mostRecentVO2Max": null,
@@ -14,6 +14,13 @@
     "heatAltitudeAcclimationDTO": null
   },
   "recent_activities": [
+    {
+      "name": "Bukit Meriam Running",
+      "type": "running",
+      "date": "2026-12-12 17:04:26",
+      "distance_km": 3.88,
+      "duration_min": 31.1
+    },
     {
       "name": "Strength",
       "type": "strength_training",
@@ -41,24 +48,9 @@
       "date": "2026-12-08 13:17:53",
       "distance_km": null,
       "duration_min": 21.3
-    },
-    {
-      "name": "Treadmill Running",
-      "type": "treadmill_running",
-      "date": "2026-12-07 13:18:36",
-      "distance_km": 2.1,
-      "duration_min": 20.5
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Treadmill Running",
-      "type": "treadmill_running",
-      "date": "2026-11-11 12:57:57",
-      "distance_km": 3.99,
-      "duration_min": 35.1,
-      "pace_min_per_km": 8.8
-    },
     {
       "name": "Shah Alam - Interval 30min",
       "type": "running",
@@ -242,6 +234,14 @@
       "distance_km": 3.8,
       "duration_min": 29.6,
       "pace_min_per_km": 7.79
+    },
+    {
+      "name": "Bukit Meriam Running",
+      "type": "running",
+      "date": "2026-12-12 17:04:26",
+      "distance_km": 3.88,
+      "duration_min": 31.1,
+      "pace_min_per_km": 8.02
     }
   ]
 }

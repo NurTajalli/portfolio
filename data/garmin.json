@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "daily": {
-    "steps": 10522,
-    "resting_hr": 73,
-    "sleep_hours": null
+    "steps": 4639,
+    "resting_hr": 67,
+    "sleep_hours": 7.2
   },
-  "vo2max": 41.5,
+  "vo2max": null,
   "training_status": {
     "userId": 115612474,
     "mostRecentVO2Max": null,
@@ -51,30 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Shah Alam - Interval 30min",
-      "type": "running",
-      "date": "2026-11-12 06:43:28",
-      "distance_km": 2.59,
-      "duration_min": 20.8,
-      "pace_min_per_km": 8.03
-    },
-    {
-      "name": "Shah Alam - Interval 30min",
-      "type": "running",
-      "date": "2026-11-12 07:18:32",
-      "distance_km": 0.41,
-      "duration_min": 2.1,
-      "pace_min_per_km": 5.12
-    },
-    {
-      "name": "Shah Alam Running",
-      "type": "running",
-      "date": "2026-11-12 07:22:36",
-      "distance_km": 4.0,
-      "duration_min": 21.6,
-      "pace_min_per_km": 5.4
-    },
     {
       "name": "Subang Jaya Running",
       "type": "running",

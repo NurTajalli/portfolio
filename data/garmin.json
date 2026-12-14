@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-13",
+  "updated_at": "2026-12-14",
   "daily": {
-    "steps": 4639,
-    "resting_hr": 67,
-    "sleep_hours": 7.2
+    "steps": 3356,
+    "resting_hr": 75,
+    "sleep_hours": null
   },
   "vo2max": null,
   "training_status": {

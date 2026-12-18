@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "daily": {
-    "steps": 435,
-    "resting_hr": 76,
+    "steps": 3589,
+    "resting_hr": 77,
     "sleep_hours": null
   },
   "vo2max": null,
@@ -51,22 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Shah Alam - 2km 5:40",
-      "type": "running",
-      "date": "2026-11-17 06:44:34",
-      "distance_km": 4.49,
-      "duration_min": 30.4,
-      "pace_min_per_km": 6.77
-    },
-    {
-      "name": "Shah Alam Running",
-      "type": "running",
-      "date": "2026-11-17 07:42:44",
-      "distance_km": 0.7,
-      "duration_min": 10.0,
-      "pace_min_per_km": 14.29
-    },
     {
       "name": "Treadmill Running",
       "type": "treadmill_running",

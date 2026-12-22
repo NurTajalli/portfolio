@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "daily": {
     "steps": null,
     "resting_hr": null,
@@ -51,22 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Miri Running",
-      "type": "running",
-      "date": "2026-11-21 06:09:49",
-      "distance_km": 1.2,
-      "duration_min": 9.8,
-      "pace_min_per_km": 8.17
-    },
-    {
-      "name": "Miri Running",
-      "type": "running",
-      "date": "2026-11-21 06:31:40",
-      "distance_km": 5.01,
-      "duration_min": 27.3,
-      "pace_min_per_km": 5.45
-    },
     {
       "name": "Miri Running",
       "type": "running",

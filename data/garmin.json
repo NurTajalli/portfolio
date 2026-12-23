@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "daily": {
     "steps": null,
     "resting_hr": null,
@@ -51,14 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Miri Running",
-      "type": "running",
-      "date": "2026-11-22 06:56:16",
-      "distance_km": 3.24,
-      "duration_min": 30.0,
-      "pace_min_per_km": 9.26
-    },
     {
       "name": "Treadmill Running",
       "type": "treadmill_running",

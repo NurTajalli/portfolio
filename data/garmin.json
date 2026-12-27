@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "daily": {
     "steps": null,
     "resting_hr": null,
@@ -51,14 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Klang - 1km x 6",
-      "type": "running",
-      "date": "2026-11-26 17:53:52",
-      "distance_km": 6.17,
-      "duration_min": 41.3,
-      "pace_min_per_km": 6.69
-    },
     {
       "name": "Klang Running",
       "type": "running",

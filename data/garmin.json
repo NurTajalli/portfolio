@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "daily": {
     "steps": null,
     "resting_hr": null,
@@ -51,14 +51,6 @@
     }
   ],
   "runs_last_30_days": [
-    {
-      "name": "Klang Running",
-      "type": "running",
-      "date": "2026-11-28 07:02:07",
-      "distance_km": 10.66,
-      "duration_min": 90.0,
-      "pace_min_per_km": 8.44
-    },
     {
       "name": "Treadmill Running",
       "type": "treadmill_running",
